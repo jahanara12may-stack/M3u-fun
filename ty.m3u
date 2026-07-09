@@ -1,0 +1,76 @@
+﻿#EXTM3U
+#EXTINF:24,Cartoon Network
+http://ott.artmott.com/Cartoonnet/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@UnitedStates",FIFA+ (720p)
+https://d2w9q46ikgrcwx.cloudfront.net/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="",FOX Sports (1080p)
+https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
+#EXTINF:-1 tvg-id="Channel4.uk@UK",Channel 4 (1080p)
+http://80.194.62.172:50002/stream/channelid/1940621521
+#EXTINF:-1 tvg-id="big buck bunny" tvg-logo="https://image.tmdb.org/t/p/w1280/i9jJzvoXET4D9pOkoEwncSdNNER.jpg" group-title="movie",big buck bunny
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTM3U x-tvg-url="https://iptv-epg.org/files/epg-us.xml.gz"
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/50/Steamboat_Willie_1928_Poster.png" group-title="Movies",Steamboat Willie
+https://www.youtube.com/watch?v=hzvEZ2Vxb94
+#EXTINF:-1  tvg-name="Comedy Central HD" tvg-id="Comedy.Central.(US).-.Eastern.Feed.us" tvg-logo="http://drewlive24.duckdns.org:9000/Logos/Comedy.png" group-title="TheTVApp",Comedy Central HD
+https://v13.thetvapp.to/hls/ComedyCentralEast/tracks-v1a1/mono.m3u8?token=E-K8z1B_tuPJ1LU0mnWCUw&expires=1780738157&user_id=MThOYUNRcG91R2RZWWlhWU9QOTRQZ1FianBLdVBzcjRQd3JRbVB1bg==
+#EXTINF:-1 tvg-logo="https://media.licdn.com/dms/image/v2/D560BAQHZl_bTMfvPpQ/company-logo_200_200/B56ZcTDS0uHEAM-/0/1748371320394/streaming_ink_media_logo?e=1785369600&v=beta&t=pvY6OLClEc5CDeZ7Wu0dksQEjppo90aZEcdJ7HbcUek",Animation+
+https://jmp2.uk/rok-2b54188672a6acb8d3e4c6b9e71a3a7c.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3e/FXX_Logo.svg" group-title="comedy",FXX
+http://23.237.104.106:8080/USA_FXX/index.m3u8
+#EXTINF:-1 tvg-id="DisneyXD" tvg-name="DISNEY XD SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/Logo_Disney_XD.png" group-title="Canais | Infantis",DISNEY XD SD
+http://23.237.104.106:8080/USA_DISNEY_XD/index.m3u8
+#EXTINF:0 tvg-logo="https://marruda3.files.wordpress.com/2017/08/annabelle_creation_poster.jpg" group-title="MOVIE",Annabelle: Creation (2017)
+http://cdnvod.setv.ca/hls/Annabelle.2.Creation.2017.720p.BluRay.H264.AAC-RARBG.mp4/master.m3u8
+#EXTINF:0 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/67/Wish_upon_ver2.jpg/220px-Wish_upon_ver2.jpg" group-title="MOVIE",Wish Upon (2017)
+http://cdnvod.setv.ca/hls/Wish.Upon.2017.UNRATED.BDRip.x264-DRONES.mp4/master.m3u8
+#EXTINF:-1 tvg-logo="https://i2.wp.com/teaser-trailer.com/wp-content/uploads/Colossal-new-poster-1.jpg" group-title="MOVIE",Colossal (2016)
+https://ia601501.us.archive.org/22/items/LaMaravillasDeLaVida201702/LaMaravillasDeLaVida2017_02.mp4
+#EXTINF:-1 tvg-logo="http://i.imgur.com/i5fGuKL.jpg" group-title="MOVIES",Jimmy Carr - Funny Business (2016)
+https://archive.org/download/JimmyCarrFunnyBusiness2016WEBDL720pMP4TDR/Jimmy%20Carr%20Funny%20Business%202016%20WEB-DL%20720p%20MP4%20-TDR-.mp4
+#EXTINF:-1 tvg-logo="http://s1.evcdn.com/images/movieposter249by373/movies/162960/162960_aa.jpg" group-title="MOVIE",Rules Don't Apply (2016)
+https://archive.org/download/RulesDontApply20161080pRemux/Rules%20Dont%20Apply%20(2016)%201080p%20Remux.mp4
+#EXTINF:-1 tvg-logo="https://i.jeded.com/i/home-2015.35899.jpg" group-title="MOVIE",Home (2015)
+https://archive.org/download/Home.2015.720p.YIFYTopArchive.IR/Home.2015.720p.YIFY_TopArchive.IR.mp4
+#EXTINF:-1 tvg-logo="http://i.imgur.com/mXKkuCn.jpg" group-title="MOVIE",Free Fall (2014)
+https://archive.org/download/FreeFall2014720p/Free%20Fall%20(2014)%20720p.mp4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/06/Carrie_Domestic_One-sheet.jpg" group-title="MOVIE",Carrie (2013)*
+https://archive.org/download/Kickay.blogspot.com_Carrie.2013.HD.1080p_201401/%5Bkickay.blogspot.com%5D%20Carrie%202013%20HD%201080p.mp4
+#EXTINF:-1 tvg-logo="http://i.imgur.com/jVQzuIJ.jpg" group-title="MOVIES",Pup (2013)
+https://archive.org/download/TorrentPopular.comPup20131080p1080p/Pup.2013.1080p.BluRay.x264.YIFY.mp4
+#EXTINF:-1 tvg-logo="https://images-na.ssl-images-amazon.com/images/I/419JFmvA%2BjL._SY445_.jpg" group-title="MOVIE",The Chinese Room (2009)
+https://archive.org/download/TheChineseRoom/thechineseroom.mp4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/1200px-Big_buck_bunny_poster_big.jpg" group-title="MOVIE",Big Buck Bunny (2008)
+https://archive.org/download/BigBuckBunny_328/BigBuckBunny_512kb.mp4
+#EXTINF:-1 tvg-logo="http://i.imgur.com/aATVnFO.jpg" group-title="MOVIES",Sobaka (2008)
+https://archive.org/download/Sobaka/sobaka.mp4
+#EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/film-poster/4/2/4/5/3/42453-steal-this-film-ii-0-230-0-345-crop.jpg" group-title="MOVIE",Steal This Film 2 (2007)
+https://archive.org/download/StealThisFilmII/Steal_This_Film_II.720p_512kb.mp4
+#EXTINF:-1 tvg-logo="http://vignette2.wikia.nocookie.net/looneytunes/images/1/12/Bah_Humduck_DVD.jpg" group-title="MOVIE",Bah Humduck! - A Looney Tunes Christmas (2006)
+https://archive.org/download/Bugs_Bunny_Collection/Bah%2C%20Humduck%21%20-%20A%20Looney%20Tunes%20Christmas%20(2006)%20-%20[arsenaloyal].mp4
+#EXTINF:-1 tvg-logo="https://cloud.blender.org/api/storage/file/eb/ebe66c8c24ea4f693c44f93076757e67-l.jpg" group-title="MOVIES",Elephants Dream (2006)
+https://archive.org/download/ElephantsDream/ed_hd_512kb.mp4
+#EXTINF:-1 tvg-logo="http://www.dvdsreleasedates.com/posters/800/M/Men-of-Honor-movie-poster.jpg" group-title="MOVIE",Men of Honor (2000)
+https://archive.org/download/MenOfHonor20001080pX264ItaEnSciencefunMux/Men%20of%20Honor%20%282000%29%201080p%20x264%20ita%20en%20%5bSciencefun%20Mux%5d.mp4
+#EXTINF:-1 tvg-logo="http://www.digitalmonsterisland.com/g_and_mothra_universe_front.jpg" group-title="MOVIE",Godzilla and Mothra: The Battle for Earth (1992)
+https://archive.org/download/GodzillaAndMothraTheBattleForEarth/Godzilla%20And%20Mothra%20The%20Battle%20For%20Earth.mp4
+#EXTINF:-1 tvg-logo="http://www.truechristianity.info/img/films/francesco_1989_cover.jpg" group-title="MOVIE",Francesco (1989)
+https://archive.org/download/Francesco1989_466/Francesco-1989-Clip_512kb.mp4
+#EXTINF:-1 tvg-logo="http://db.rozamira.net/uploads/attach/6/c/4336.jpg" group-title="MOVIE",Protectors of the Universe (1983)
+https://archive.org/download/protectors_of_the_universe_korean_animation/korean_animation_protectors_of_the_universe_512kb.mp4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/FiveMinutesTo_Live.jpg/220px-FiveMinutesTo_Live.jpg" group-title="MOVIE",Five Minutes To Live (1961)
+https://archive.org/download/Five_Minutes_To_Live.avi/Five_Minutes_to_Live_512kb.mp4
+#EXTINF:-1 tvg-logo="http://www.benitomovieposter.com/catalog/images/movieposter/3882.jpg" group-title="MOVIE",Hercules and the Captive Women (1961)
+https://archive.org/download/cco__HerculesandtheCaptiveWomen/cco_herculesandthecaptivewomen_512kb.mp4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/b/b5/170592-Judgment-at-Nuremberg-Posters.jpg/220px-170592-Judgment-at-Nuremberg-Posters.jpg" group-title="MOVIE",Judgment at Nuremberg (1961)
+https://archive.org/download/Judgment.at.Nuremberg.1961.1080p.BluRay.X264YIFY/Judgment.at.Nuremberg.1961.1080p.BluRay.X264-YIFY.mp4
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/7/75/Mothra.jpg/220px-Mothra.jpg" group-title="MOVIE",Mothra (1961)
+https://archive.org/download/Mothra_201611/Mothra.mp4
+#EXTINF:-1 tvg-logo="https://images-na.ssl-images-amazon.com/images/I/51Q5KGRH1VL._SY445_.jpg" group-title="MOVIE",The Phantom Planet (1961)
+https://archive.org/download/Phantom_Planet/The_Phantom_Planet_512kb.mp4
+#EXTINF:-1 tvg-logo="http://www.benitomovieposter.com/catalog/images/movieposter/41138.jpg" group-title="MOVIE",The White Warrior (1961)
+https://archive.org/download/TheWhiteWarrior1961/TheWhiteWarrior1961_512kb.mp4
+#EXTINF:-1 tvg-logo="https://filmmakeriq.com/wp-content/uploads/2011/06/the-fast-and-the-furious-movie-poster-1955-1020452824.jpg" group-title="MOVIE",The Fast and The Furious (1955)
+https://archive.org/download/TheFastandtheFuriousJohnIreland1954goofyrip/TheFastandtheFuriousJohnIreland1954goofyrip_512kb.mp4
+#EXTINF:-1,24/7:: Family Guy | SD
+ http://my.streamerstv.com:25461/Bob123/Bob123/2518
